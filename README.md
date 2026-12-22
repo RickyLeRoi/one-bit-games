@@ -25,7 +25,7 @@ engine/           il motore comune (contratto e API in engine/README.md)
   test/           harness, test unitari, guardie, conformance, suite E2E generiche
 games/
   last-rung/      un gioco: game.json, index.html, src/, test/, README.md
-  faro/ valanga/ formicaio/ sabbia/   gli altri giochi (senza-luce/ e' un prototipo parcheggiato)
+  faro/ valanga/ formicaio/ sabbia/ abisso/ fiamma/   gli altri giochi (senza-luce/ e' un prototipo parcheggiato)
 dist/             output della build, non versionato (si genera con npm run build)
   <id>.html       il gioco in un solo file (doppio clic)
   site/           quello che va su Pages: index.html (hub) e <id>/ (app installabile)
@@ -50,7 +50,7 @@ NODE_PATH=$(npm root -g) node engine/test/e2e/run.js --game last-rung   # collau
 
 Su PowerShell l'ultimo comando diventa `$env:NODE_PATH = (npm root -g); node engine/test/e2e/run.js --game last-rung`. Gli screenshot dei test finiscono in `dist/shots/`.
 
-Durante lo sviluppo si può aprire direttamente `games/<id>/index.html`: i sorgenti sono script classici e funzionano anche da `file://`, senza build. I test girano su `dist/`, quindi dopo ogni modifica ai sorgenti serve `npm run build`.
+Durante lo sviluppo si può aprire direttamente `games/<id>/index.html`: i sorgenti sono script classici e funzionano anche da `file://`, senza build. I test girano su `dist/`, quindi dopo ogni modifica ai sorgenti serve `npm run build`: se la build di un gioco manca, `npm test` si ferma subito e lo dice.
 
 Gli snapshot golden (`games/<id>/test/golden/`) non si rigenerano per far passare un test: `node games/<id>/test/golden.js --update` solo dopo una modifica voluta del comportamento.
 

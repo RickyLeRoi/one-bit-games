@@ -25,6 +25,14 @@ for (const entry of fs.readdirSync(gamesDirectory, { withFileTypes: true })) {
   }
 }
 
+// 20261221 ++ RG #missing_build_message: fail once and clearly instead of once per suite
+const missingBuilds = fs.readdirSync(gamesDirectory)
+  .filter(id => fs.existsSync(path.join(gamesDirectory, id, 'game.json')) && !fs.existsSync(path.join(ROOT, 'dist', id + '.html')));
+if (missingBuilds.length) {
+  console.error('manca la build di: ' + missingBuilds.join(', ') + '. Lancia "npm run build" prima di "npm test".');
+  process.exit(1);
+}
+
 let failed = 0;
 for (const [label, file] of steps) {
   console.log('\n=== ' + label + ' (' + file + ')');

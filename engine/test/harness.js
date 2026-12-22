@@ -9,7 +9,10 @@ const W = 384, H = 216;
 
 // Reads the built single-file game dist/<id>.html (node engine/tools/build.js <id>).
 function loadSource(gameId) {
-  const html = fs.readFileSync(path.join(ROOT, 'dist', gameId + '.html'), 'utf8');
+  const bundle = path.join(ROOT, 'dist', gameId + '.html');
+  // 20261221 ** RG #missing_build_message
+  if (!fs.existsSync(bundle)) throw new Error('manca dist/' + gameId + '.html: lancia "npm run build" prima dei test');
+  const html = fs.readFileSync(bundle, 'utf8');
   return html.match(/<script>([\s\S]*)<\/script>/)[1];
 }
 

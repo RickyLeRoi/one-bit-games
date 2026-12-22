@@ -36,7 +36,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        game: [last-rung, faro, valanga, formicaio, sabbia]
+        game: [last-rung, faro, valanga, formicaio, sabbia, abisso, fiamma, senza-luce]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

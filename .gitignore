@@ -6,6 +6,7 @@ node_modules/
 
 # screenshots written by the test suites
 test/shots/
+.playwright-mcp/
 
 # logs
 *.log
