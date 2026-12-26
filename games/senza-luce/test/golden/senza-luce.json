@@ -1,0 +1,325 @@
+{
+ "game": "senza-luce",
+ "scenarios": {
+  "N01": {
+   "checkpoints": [
+    {
+     "at": 240,
+     "state": "b8c5d34d515757424e254f64c51d749674812e8c",
+     "frame": "1986441bad3970e8dccd526c8e1dd52ebe1332a5"
+    }
+   ],
+   "end": {
+    "state": "title",
+    "frame": 240,
+    "score": 0
+   },
+   "rng": 0.29814626229926944
+  },
+  "N02": {
+   "checkpoints": [
+    {
+     "at": 300,
+     "state": "dc5898df7a7d5b275a05b4be9a7a2c4c377b4777",
+     "frame": "12cd323f4c8e83a36229a7ad75b1a5c0cbfa9c8b"
+    },
+    {
+     "at": 600,
+     "state": "6d8399e2d819aed79bdaa6686c255272e7445d25",
+     "frame": "b2ebcebc006df85f6fa5ef35850d0a81c5e6b895"
+    },
+    {
+     "at": 900,
+     "state": "53ed873d183768aa7f72c821b72c4b7e37b4658d",
+     "frame": "0ef54315bf35f4a2a50c95977c13a4df0b9b7ccb"
+    },
+    {
+     "at": 1200,
+     "state": "4d575ba8a3fcfe5c3df78030b8c4b28aaf14aa23",
+     "frame": "a566a18cd4bb3e0f72fd56072edcbb1086cc9c31"
+    },
+    {
+     "at": 1500,
+     "state": "11b2a2e664ff37f78370d0452fe8c723586dae3b",
+     "frame": "600e69fe57f6af9b74a485afbd4d0280b028dc50"
+    },
+    {
+     "at": 1800,
+     "state": "7bcb707141b67713960b7219ce6ba943f3c0b467",
+     "frame": "56443397c9e6e09655dbb5959553611235153562"
+    },
+    {
+     "at": 2100,
+     "state": "1b1d56d223b7ba793479c1f8b7f5d211216ddf1a",
+     "frame": "b3f5422d420637bce1709627fa924f336db9bd71"
+    },
+    {
+     "at": 2400,
+     "state": "343cb0697c8f88b66399a2df8d6983fee169baba",
+     "frame": "5aba0ec0bda0e2c45216091a7bd82393d4fdeb03"
+    }
+   ],
+   "end": {
+    "state": "play",
+    "frame": 2406,
+    "score": 0
+   },
+   "rng": 0.21795372967608273
+  },
+  "N03": {
+   "checkpoints": [
+    {
+     "at": 300,
+     "state": "8ff0db1fefd41a0897f4f6bb77520e53806da777",
+     "frame": "90b0babf7825b4d1db1216ccb9eb32a2dd4d0fe3"
+    },
+    {
+     "at": 600,
+     "state": "e9cbbe92ceca547ab72a7725d7e4de6f15ede63c",
+     "frame": "2858d2e52251023c0faf1227771bc5da287bec52"
+    },
+    {
+     "at": 900,
+     "state": "2eb4beb3fceb0542998f7e4d3f26f9c97e1473ab",
+     "frame": "e801e5c537ab4c9960864dea2f9fe78ded709fe6"
+    },
+    {
+     "at": 1200,
+     "state": "925ad334afd064b5c67faa8462c5c15e1dfad29c",
+     "frame": "9cb268efdbaa6cf919f91d699255de1f09d5a3bd"
+    },
+    {
+     "at": 1500,
+     "state": "8540457ddf9e8a4324559d111b982bba3ea7cb81",
+     "frame": "b12bea59fde9943321896c950a708a8336d20bdb"
+    },
+    {
+     "at": 1800,
+     "state": "f29f65eb8b9d44ba523020ac8e28d4c85a5c5835",
+     "frame": "0f823623dc379048bc3e421e038b034c242ff2e9"
+    },
+    {
+     "at": 2100,
+     "state": "0804ee92351c4d2e75e92b93e958bcd3c71d8642",
+     "frame": "f1f26b747b4d5982feacde875db455bf69b63e70"
+    },
+    {
+     "at": 2400,
+     "state": "2f37e062218080abcc7a385c9d26ebba227ddb7e",
+     "frame": "f600f798279bbaaeec02d5a711ffe02fa32b9f4d"
+    }
+   ],
+   "end": {
+    "state": "play",
+    "frame": 2406,
+    "score": 0
+   },
+   "rng": 0.881615060614422
+  },
+  "N04": {
+   "checkpoints": [
+    {
+     "at": 300,
+     "state": "4973d6a1caceebbc47e9ca921652e90abcf27d01",
+     "frame": "dc5b36f72f6104e69de5b92521200b5aeb1cc3d1"
+    },
+    {
+     "at": 600,
+     "state": "6efd6f0663458041862204b06d5505d1e1a6549e",
+     "frame": "2ac60bf3e29e1c86d41b254928544d148c0ec6e0"
+    },
+    {
+     "at": 900,
+     "state": "90c1bbb9360ee819b6cc5011434ec39c0ba5f721",
+     "frame": "7d5c7ff6f013197af5f1c60045662ad807f08bd3"
+    },
+    {
+     "at": 1200,
+     "state": "8bf46f3c4c6b92cbb7fd6d31e0fadd5e9db759f6",
+     "frame": "bef73f781d9270375cb180f728e520d844076613"
+    },
+    {
+     "at": 1500,
+     "state": "5f3f69eee679b322d68cdab8895b658b1c116ba1",
+     "frame": "2b65461592c5b346a527b3060bd5fea71a566b4a"
+    },
+    {
+     "at": 1800,
+     "state": "8b009e9c1c4fabb27c45ea62ce8927e5b69e0572",
+     "frame": "87ef94f86b046f9b036d976101215c8c705c82b0"
+    },
+    {
+     "at": 2100,
+     "state": "1c7fb1ec0cf4931f8ccd5ba2a14de8ed4aa6c529",
+     "frame": "f525e952c0ac464f4342ee5c988bc1607e64281c"
+    },
+    {
+     "at": 2400,
+     "state": "a72387dc30cb5d99cc204a633943cb408d1abe46",
+     "frame": "cf8389bad90e058bc6576842c5d6747efb10ad3f"
+    }
+   ],
+   "end": {
+    "state": "play",
+    "frame": 2406,
+    "score": 0
+   },
+   "rng": 0.3284523505717516
+  },
+  "N05": {
+   "checkpoints": [
+    {
+     "at": 300,
+     "state": "2e01a6da802d502169d1e15aa3f6269d76a7527c",
+     "frame": "daebda5f6d109c452b433676d21588fccc6d329c"
+    },
+    {
+     "at": 600,
+     "state": "14e8ade8f2c84a2c19f51bb98ee7529342ab4f06",
+     "frame": "c09998a66c3a95301da94fc78cd559e674df37c0"
+    },
+    {
+     "at": 900,
+     "state": "ba8e89bada7be7acb6d84b88857ea43728ef15c7",
+     "frame": "58f3d9872907531d6fb92588612751be92121611"
+    },
+    {
+     "at": 1200,
+     "state": "1e7f1a2968a2bd4f034ae442976a6bf6da4e27aa",
+     "frame": "6e6b71ecb71c29a0f68fce668ae9d5ffca203fbc"
+    },
+    {
+     "at": 1500,
+     "state": "0941bc3792ab34d0ad14c6f3a07f68706006b011",
+     "frame": "b78d85aa35fa0f76932591453e6637f4f0493e5b"
+    }
+   ],
+   "end": {
+    "state": "play",
+    "frame": 1504,
+    "score": 0
+   },
+   "rng": 0.06387370359152555
+  },
+  "N06": {
+   "checkpoints": [
+    {
+     "at": 300,
+     "state": "d6277792b2252e89aac2466c2d64217285ae8229",
+     "frame": "35bc00b9a14dbb55a8bd8c6fa3325649e30349b9"
+    },
+    {
+     "at": 600,
+     "state": "b7e536368bf574a6c0e0f75e33eb7f08aa973f61",
+     "frame": "d3af28a426f96149a1fa2f16c4126a995ef23268"
+    },
+    {
+     "at": 900,
+     "state": "a9622ba48780329ddeecbd98ae7f0eb9d511877e",
+     "frame": "e2ebfa7e4210e5a641c4453aad0aa94814852c8c"
+    },
+    {
+     "at": 1200,
+     "state": "bb21a11f66f39a977edc4e715cfc1b5d3c3f1c8a",
+     "frame": "4dee2fc82f80bf6d05b970d5adf556225d1fc38d"
+    },
+    {
+     "at": 1500,
+     "state": "9053ecf6d6046fdc2622e5295b6fbe01154593ed",
+     "frame": "a1f1bae826845a70354233148171179c8516d5dd"
+    },
+    {
+     "at": 1800,
+     "state": "b3ece457128317c34c6da2d7dbab7face243e145",
+     "frame": "1a54d0b7c7e07f4f2a2327fe7aeb8d282115e7f4"
+    }
+   ],
+   "end": {
+    "state": "play",
+    "frame": 1805,
+    "score": 0
+   },
+   "rng": 0.9559121215716004
+  },
+  "N07": {
+   "checkpoints": [
+    {
+     "at": 300,
+     "state": "942357c4d7b57d8587208b905033d505c9c43916",
+     "frame": "0c3a92cc89037d53c8925e190323d1a6689fb9ad"
+    },
+    {
+     "at": 600,
+     "state": "833590384175d5b828f88578b09b06dafd73a3a0",
+     "frame": "0278dffbfb9c6631c7eb784636db212785d0c047"
+    },
+    {
+     "at": 900,
+     "state": "3d001fc6af35488cbbc59cc5b55552fb9269986b",
+     "frame": "cc01bb448875bf1764c57070414984eeec946bc7"
+    },
+    {
+     "at": 1200,
+     "state": "7da0d3fc8bae7f63d0cd80eae07d058082ca2087",
+     "frame": "1a69585c8f5af20c8f9caae6702fc88c2ce66e94"
+    },
+    {
+     "at": 1500,
+     "state": "9e26521555f12dc7caab046bb04288a01f1b7a0b",
+     "frame": "47332ec5cdbcfc5aa262dcd7238ec07d5a1c3aff"
+    },
+    {
+     "at": 1800,
+     "state": "5a4a5896e70481e065fb93ebb57fc0e968d38023",
+     "frame": "2c5fefb958d1c1d7c63b4df71dda6e1ba8ea3dc3"
+    },
+    {
+     "at": 2100,
+     "state": "ec3de06407965d01eeeaf4806340cc1c58c41808",
+     "frame": "1c94a4370592dab76c802d9f4088f65157b5e8c3"
+    },
+    {
+     "at": 2400,
+     "state": "d24fd1c85a4bf5fc9d07221758411c2b8a8f42ce",
+     "frame": "4cc7f6c9ec28bc714a986f971b442ca1ca6465b9"
+    },
+    {
+     "at": 2700,
+     "state": "0a03479f18be7ecd423011d382519aaa9abe71ad",
+     "frame": "eb9535d264fe02e10d547a56ba48fb501750ada7"
+    },
+    {
+     "at": 3000,
+     "state": "30b993885050d210304871f5b32925be5572268a",
+     "frame": "cc5961a405a6e99445f33333e892adf23f4c306c"
+    }
+   ],
+   "end": {
+    "state": "done",
+    "frame": 3001,
+    "score": 750
+   },
+   "rng": 0.6427222779020667
+  },
+  "N08": {
+   "checkpoints": [
+    {
+     "at": "registrata",
+     "state": "a87c64a9c55637e7fe9945a3a371954af26886e9",
+     "frame": "c67c3aeeffbd4eead1f4aa311b0c98b2840fdf6c"
+    },
+    {
+     "at": "replay",
+     "state": "a87c64a9c55637e7fe9945a3a371954af26886e9",
+     "frame": "c018c8310c0743fd057746523111498146d8360e"
+    }
+   ],
+   "end": {
+    "state": "replay",
+    "frame": 1504,
+    "score": 0
+   },
+   "rng": 0.5454750827047974
+  }
+ }
+}

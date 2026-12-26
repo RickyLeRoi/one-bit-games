@@ -1,0 +1,121 @@
+{
+ "game": "fiamma",
+ "scenarios": {
+  "C01": {
+   "checkpoints": [
+    {
+     "at": 240,
+     "frame": "56aa42799cc0c1f2f6e3c8ed4ec20e38ef8cb810"
+    }
+   ]
+  },
+  "C02": {
+   "checkpoints": [
+    {
+     "at": 300,
+     "frame": "baac0706563eb445ca4750416638227ede027f20"
+    },
+    {
+     "at": 600,
+     "frame": "c6fdc7266731a66217dd2a5978e3cd9e6ad29fe5"
+    },
+    {
+     "at": 900,
+     "frame": "6e8567c44e23b34a8e291924e7d7d7a13734d9d1"
+    },
+    {
+     "at": 1200,
+     "frame": "7f6352a57ae73afb247319ad25bf26972854fba9"
+    },
+    {
+     "at": 1500,
+     "frame": "e99dfa20a4cee8a46ed994e48d8137e69bd30ae3"
+    },
+    {
+     "at": 1800,
+     "frame": "1b1627872ff556291d3b1830e0a4df850d2bd498"
+    },
+    {
+     "at": 2100,
+     "frame": "57a8a8223dac8755adc7b36f20317280e04e1015"
+    },
+    {
+     "at": 2400,
+     "frame": "0211d4ca073426f1f8e9b87debb6489230475647"
+    }
+   ]
+  },
+  "C03": {
+   "checkpoints": [
+    {
+     "at": 300,
+     "frame": "7d86ee9827e82d41450b85f37eb6e145a993afa3"
+    },
+    {
+     "at": 600,
+     "frame": "0762966e1bb6585daf1b69733cabff947344f7f7"
+    },
+    {
+     "at": 900,
+     "frame": "1fe5b14bee17fc5bb7bf66b0d6d0759508168440"
+    },
+    {
+     "at": 1200,
+     "frame": "5702ab1d8cddec3bd01c6ca07ea405c76ebf99d4"
+    },
+    {
+     "at": 1500,
+     "frame": "426681611fc702ef921010a33b311ecdf803c80c"
+    },
+    {
+     "at": 1800,
+     "frame": "dc54a5e6aa26867947293e56d2f2cb2270244cb1"
+    },
+    {
+     "at": 2100,
+     "frame": "e4b5a42b4a1d3728e2fd874934cc99f6739878bc"
+    },
+    {
+     "at": 2400,
+     "frame": "635d650b716402d20758346e380951911b051be3"
+    }
+   ]
+  },
+  "C04": {
+   "checkpoints": [
+    {
+     "at": 300,
+     "frame": "85bdf699cf7c438e5ad338f11acdadb9732334d8"
+    },
+    {
+     "at": 600,
+     "frame": "1526d70351859046e6ad7a126c9211ee166b3e50"
+    },
+    {
+     "at": 900,
+     "frame": "3e72abebb38b3ac8593bb73402b5b85e482d35af"
+    },
+    {
+     "at": 1200,
+     "frame": "99e589a9f18d81172622a38bc084980ca9b6e18e"
+    },
+    {
+     "at": 1500,
+     "frame": "7cc46a5af2a8607e97450539d2e9ed19c2e4b5d9"
+    },
+    {
+     "at": 1800,
+     "frame": "022134f6c4e22c69d6c14bad9edbe295e60da386"
+    },
+    {
+     "at": 2100,
+     "frame": "a5ca33839363dec37f5a9e63f5ddfcc11d89f1bf"
+    },
+    {
+     "at": 2400,
+     "frame": "aea84ee8fae1771b12877d30fdd9ea552f4cad5b"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,325 @@
+{
+ "game": "fiamma",
+ "scenarios": {
+  "C01": {
+   "checkpoints": [
+    {
+     "at": 240,
+     "state": "33a69aec442ea2f267b2723e0413f3f7125ae71e",
+     "frame": "56aa42799cc0c1f2f6e3c8ed4ec20e38ef8cb810"
+    }
+   ],
+   "end": {
+    "state": "title",
+    "frame": 240,
+    "score": 0
+   },
+   "rng": 0.34844749700278044
+  },
+  "C02": {
+   "checkpoints": [
+    {
+     "at": 300,
+     "state": "f682e045ef023dce8d712600462d671896f1149e",
+     "frame": "baac0706563eb445ca4750416638227ede027f20"
+    },
+    {
+     "at": 600,
+     "state": "dec7857d33bc5d4c5dc756e6e1cfbcc08c200380",
+     "frame": "c6fdc7266731a66217dd2a5978e3cd9e6ad29fe5"
+    },
+    {
+     "at": 900,
+     "state": "2f721b507ff2ae60189910aed8b55c2bb689461d",
+     "frame": "6e8567c44e23b34a8e291924e7d7d7a13734d9d1"
+    },
+    {
+     "at": 1200,
+     "state": "777b2c4f88ca89d14a232ed5b9fcfad1cad43fa8",
+     "frame": "7f6352a57ae73afb247319ad25bf26972854fba9"
+    },
+    {
+     "at": 1500,
+     "state": "3d2ca3c52a09c26864fae663c1b798ba1669ef36",
+     "frame": "e99dfa20a4cee8a46ed994e48d8137e69bd30ae3"
+    },
+    {
+     "at": 1800,
+     "state": "4f6f4017d923dab26632c1e022394448484b34f0",
+     "frame": "1b1627872ff556291d3b1830e0a4df850d2bd498"
+    },
+    {
+     "at": 2100,
+     "state": "985779940ffdf9960242a7d495f1db4aa20cabd9",
+     "frame": "57a8a8223dac8755adc7b36f20317280e04e1015"
+    },
+    {
+     "at": 2400,
+     "state": "88516d3c5a5af07709a0dd6a6ade2f88e6bf18a7",
+     "frame": "0211d4ca073426f1f8e9b87debb6489230475647"
+    }
+   ],
+   "end": {
+    "state": "play",
+    "frame": 2402,
+    "score": 0
+   },
+   "rng": 0.2805995400995016
+  },
+  "C03": {
+   "checkpoints": [
+    {
+     "at": 300,
+     "state": "0b1b0faf8c4c0dde555d1721bf743dbcb00bfc48",
+     "frame": "7d86ee9827e82d41450b85f37eb6e145a993afa3"
+    },
+    {
+     "at": 600,
+     "state": "aed236a405df7b963dfbca32f6cc4c9424b01cb4",
+     "frame": "0762966e1bb6585daf1b69733cabff947344f7f7"
+    },
+    {
+     "at": 900,
+     "state": "d7d241c9fd8bee1c4e4b732c6badcb73d34a2f14",
+     "frame": "1fe5b14bee17fc5bb7bf66b0d6d0759508168440"
+    },
+    {
+     "at": 1200,
+     "state": "f59928ff2437962251dfaae4bab19a38b0007a20",
+     "frame": "5702ab1d8cddec3bd01c6ca07ea405c76ebf99d4"
+    },
+    {
+     "at": 1500,
+     "state": "24afe4a26e56c590f82a00d4ece0d956e1623a1e",
+     "frame": "426681611fc702ef921010a33b311ecdf803c80c"
+    },
+    {
+     "at": 1800,
+     "state": "49bfe7d14b5f3ca95042b4e09cf34a652ef2e094",
+     "frame": "dc54a5e6aa26867947293e56d2f2cb2270244cb1"
+    },
+    {
+     "at": 2100,
+     "state": "b68dc96c7cfe45071f5e5873bdab93f2471d03b9",
+     "frame": "e4b5a42b4a1d3728e2fd874934cc99f6739878bc"
+    },
+    {
+     "at": 2400,
+     "state": "8a42417f422833f3fe889bb8287dd562f5d87ab2",
+     "frame": "635d650b716402d20758346e380951911b051be3"
+    }
+   ],
+   "end": {
+    "state": "play",
+    "frame": 2402,
+    "score": 0
+   },
+   "rng": 0.4123241826891899
+  },
+  "C04": {
+   "checkpoints": [
+    {
+     "at": 300,
+     "state": "78990bf9122d474b013b363fc8fae4779ba5af2a",
+     "frame": "85bdf699cf7c438e5ad338f11acdadb9732334d8"
+    },
+    {
+     "at": 600,
+     "state": "dd547326296eff0823ecc105556a6e0d0bedcbba",
+     "frame": "1526d70351859046e6ad7a126c9211ee166b3e50"
+    },
+    {
+     "at": 900,
+     "state": "bacc08bb55ec6b13deca176904c09b2f9318e8d0",
+     "frame": "3e72abebb38b3ac8593bb73402b5b85e482d35af"
+    },
+    {
+     "at": 1200,
+     "state": "201c27564224f51a1a2d21955003261c1f1de26a",
+     "frame": "99e589a9f18d81172622a38bc084980ca9b6e18e"
+    },
+    {
+     "at": 1500,
+     "state": "ad820c27cd9cc1a5a7707309a64775c1c7c3e3b7",
+     "frame": "7cc46a5af2a8607e97450539d2e9ed19c2e4b5d9"
+    },
+    {
+     "at": 1800,
+     "state": "70cb724a54671b626d19a71e8fd154984933553a",
+     "frame": "022134f6c4e22c69d6c14bad9edbe295e60da386"
+    },
+    {
+     "at": 2100,
+     "state": "1071624c7e8375a06f7c002b5969b3b4c962108d",
+     "frame": "a5ca33839363dec37f5a9e63f5ddfcc11d89f1bf"
+    },
+    {
+     "at": 2400,
+     "state": "2d946b46baf32c643c4442ab505605a94f5c3b87",
+     "frame": "aea84ee8fae1771b12877d30fdd9ea552f4cad5b"
+    }
+   ],
+   "end": {
+    "state": "play",
+    "frame": 2402,
+    "score": 0
+   },
+   "rng": 0.5207051741890609
+  },
+  "C05": {
+   "checkpoints": [
+    {
+     "at": 300,
+     "state": "49cfdc80a2bd75f0e241d96f26d44fe0d1463ef8",
+     "frame": "e6bc99fa60ec562264498484e5b06e78ad8f363d"
+    },
+    {
+     "at": 600,
+     "state": "007b787e4700592b708566151104ce50b2ef74a4",
+     "frame": "6f7df233abcd4cb371de1b358dd625912e2f5eb7"
+    },
+    {
+     "at": 900,
+     "state": "8d83b274f90ab665eaa22c5deaeb69feef94c0b9",
+     "frame": "1d684c2b0e2ca144735d6316563433dcb17896ad"
+    },
+    {
+     "at": 1200,
+     "state": "32ccaff2e3d5f0db99b8d0bd242cdf5b1a9b4c16",
+     "frame": "0cd80ad3e555cb876fe09daa47489e8b2cfb5f98"
+    },
+    {
+     "at": 1500,
+     "state": "c139ebf91c2fad538b536b559c746e94cd803a25",
+     "frame": "2793e0c412b37faa167243a04c37e2ef66850fa2"
+    }
+   ],
+   "end": {
+    "state": "play",
+    "frame": 1502,
+    "score": 0
+   },
+   "rng": 0.9531986815854907
+  },
+  "C06": {
+   "checkpoints": [
+    {
+     "at": 300,
+     "state": "fa6d0b18eb7f686544dd5368a13dd1374c393fa7",
+     "frame": "178f57e690114ddd917f87cae4d9e0125865c9a7"
+    },
+    {
+     "at": 600,
+     "state": "4d21c9d7b831ec2da99d7d051f8259328d208498",
+     "frame": "60d92af3ba8731efceb47443c5a2ae19d04b8552"
+    },
+    {
+     "at": 900,
+     "state": "4c93bcdd88eb79e3d5958557c53f21d4434f29d1",
+     "frame": "0efca5bcfa737f607ff4ce6740ef6fc68ab22e0c"
+    },
+    {
+     "at": 1200,
+     "state": "95c4350337f21c0b4f54fff4281db74996730872",
+     "frame": "8e39fa5af2aefe2a9dd2a3d16f51936efc4a4ed3"
+    },
+    {
+     "at": 1500,
+     "state": "43537b44f4ac2381ba861a2b181556c1a4813275",
+     "frame": "298e7b5b668db72acaa3d1d961ce1e5ef066435e"
+    },
+    {
+     "at": 1800,
+     "state": "823292304b8247d5e52354fd0769b19933964fbe",
+     "frame": "f75c6120a661fb31016d62c692947cbc7c88388f"
+    }
+   ],
+   "end": {
+    "state": "play",
+    "frame": 1802,
+    "score": 0
+   },
+   "rng": 0.33623151667416096
+  },
+  "C07": {
+   "checkpoints": [
+    {
+     "at": 300,
+     "state": "e243f56a9cdc8099707b4ec5a6089c905e7fe00d",
+     "frame": "fbf52e666d1c691efe85c68ece0573e38486cfe9"
+    },
+    {
+     "at": 600,
+     "state": "3fd9c6ab8ef6aa6395357ec9d9be9ddf25e3d2a0",
+     "frame": "94216de598332606ce58faa93fef83336bcfd14a"
+    },
+    {
+     "at": 900,
+     "state": "980eb48bea1b306272dc290985c044d9e9bfc96a",
+     "frame": "b371b06c9fb1556e5e16c509368e7b3d63dcc0f9"
+    },
+    {
+     "at": 1200,
+     "state": "c763de59ed014edf57abfa906ec0d9c9a692ff18",
+     "frame": "5524dbcdd0170168f11a6ebc43751392a165697e"
+    },
+    {
+     "at": 1500,
+     "state": "79d14e3952d237673edd3569e07d1868cb872e48",
+     "frame": "1cae4d1c12ad18ec8cbd17cbe649173a6236f154"
+    },
+    {
+     "at": 1800,
+     "state": "69d75f5f715b20de0f51a152d017479f2e61af16",
+     "frame": "8ad9f083d5343aff29cb91478832534205abb3cc"
+    },
+    {
+     "at": 2100,
+     "state": "36b26ed705754e85bc21644b637a2ef2b66bc6f1",
+     "frame": "89a4d09a5c525d01c19f89ef77bd6ed16eb5e482"
+    },
+    {
+     "at": 2400,
+     "state": "dcf2c2eaaa71ce8292198078871ef036cfb7d5de",
+     "frame": "6d6caddb8343a814840e55e8afc205dc3a63026e"
+    },
+    {
+     "at": 2700,
+     "state": "df18ae4e244c69eb1168b45fa5c39968c55671fa",
+     "frame": "ac2216a8f752916e59c64dae35666e72bbf6964a"
+    },
+    {
+     "at": 3000,
+     "state": "3e9964fa537feaebc8c434bedc59d3fe33365fff",
+     "frame": "9c8aede1c605e41d24675549d96008edf2d8081f"
+    }
+   ],
+   "end": {
+    "state": "play",
+    "frame": 3001,
+    "score": 200
+   },
+   "rng": 0.17431776295416057
+  },
+  "C08": {
+   "checkpoints": [
+    {
+     "at": "registrata",
+     "state": "830e45a19119e6c9c3f4409838487fef95c7486f",
+     "frame": "1a50bf98f64b495cfcb9c3855bf043d6cfdf174a"
+    },
+    {
+     "at": "replay",
+     "state": "830e45a19119e6c9c3f4409838487fef95c7486f",
+     "frame": "303509654331091b1b8b16637fcfbc954929ad44"
+    }
+   ],
+   "end": {
+    "state": "replay",
+    "frame": 1502,
+    "score": 0
+   },
+   "rng": 0.23521639872342348
+  }
+ }
+}
